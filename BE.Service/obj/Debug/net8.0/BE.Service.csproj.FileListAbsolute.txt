@@ -1,0 +1,16 @@
+D:\SWP391_BE\BE.Service\bin\Debug\net8.0\BE.Service.deps.json
+D:\SWP391_BE\BE.Service\bin\Debug\net8.0\BE.Service.dll
+D:\SWP391_BE\BE.Service\bin\Debug\net8.0\BE.Service.pdb
+D:\SWP391_BE\BE.Service\bin\Debug\net8.0\BE.Repository.dll
+D:\SWP391_BE\BE.Service\bin\Debug\net8.0\BE.Repository.pdb
+D:\SWP391_BE\BE.Service\obj\Debug\net8.0\BE.Service.csproj.AssemblyReference.cache
+D:\SWP391_BE\BE.Service\obj\Debug\net8.0\BE.Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\SWP391_BE\BE.Service\obj\Debug\net8.0\BE.Service.AssemblyInfoInputs.cache
+D:\SWP391_BE\BE.Service\obj\Debug\net8.0\BE.Service.AssemblyInfo.cs
+D:\SWP391_BE\BE.Service\obj\Debug\net8.0\BE.Service.csproj.CoreCompileInputs.cache
+D:\SWP391_BE\BE.Service\obj\Debug\net8.0\BE.Service.sourcelink.json
+D:\SWP391_BE\BE.Service\obj\Debug\net8.0\BE.Service.csproj.Up2Date
+D:\SWP391_BE\BE.Service\obj\Debug\net8.0\BE.Service.dll
+D:\SWP391_BE\BE.Service\obj\Debug\net8.0\refint\BE.Service.dll
+D:\SWP391_BE\BE.Service\obj\Debug\net8.0\BE.Service.pdb
+D:\SWP391_BE\BE.Service\obj\Debug\net8.0\ref\BE.Service.dll

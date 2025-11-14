@@ -1,0 +1,15 @@
+D:\SWP391_BE\BE.Repository\bin\Debug\net8.0\BE.Repository.deps.json
+D:\SWP391_BE\BE.Repository\bin\Debug\net8.0\BE.Repository.runtimeconfig.json
+D:\SWP391_BE\BE.Repository\bin\Debug\net8.0\BE.Repository.dll
+D:\SWP391_BE\BE.Repository\bin\Debug\net8.0\BE.Repository.pdb
+D:\SWP391_BE\BE.Repository\obj\Debug\net8.0\BE.Repository.csproj.AssemblyReference.cache
+D:\SWP391_BE\BE.Repository\obj\Debug\net8.0\BE.Repository.GeneratedMSBuildEditorConfig.editorconfig
+D:\SWP391_BE\BE.Repository\obj\Debug\net8.0\BE.Repository.AssemblyInfoInputs.cache
+D:\SWP391_BE\BE.Repository\obj\Debug\net8.0\BE.Repository.AssemblyInfo.cs
+D:\SWP391_BE\BE.Repository\obj\Debug\net8.0\BE.Repository.csproj.CoreCompileInputs.cache
+D:\SWP391_BE\BE.Repository\obj\Debug\net8.0\BE.Repository.sourcelink.json
+D:\SWP391_BE\BE.Repository\obj\Debug\net8.0\BE.Repository.dll
+D:\SWP391_BE\BE.Repository\obj\Debug\net8.0\refint\BE.Repository.dll
+D:\SWP391_BE\BE.Repository\obj\Debug\net8.0\BE.Repository.pdb
+D:\SWP391_BE\BE.Repository\obj\Debug\net8.0\BE.Repository.genruntimeconfig.cache
+D:\SWP391_BE\BE.Repository\obj\Debug\net8.0\ref\BE.Repository.dll
